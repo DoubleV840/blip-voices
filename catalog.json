@@ -100,6 +100,16 @@
       "vowels": true
     },
     {
+      "name": "owl",
+      "author": "Pageturner",
+      "theme": "creature",
+      "description": "Like you're talking to Blathers",
+      "license": "CC0-1.0",
+      "added": "2026-11-30",
+      "source": "site",
+      "version": "8eb555067085"
+    },
+    {
       "name": "floppy",
       "author": "Pageturner",
       "theme": "weird",
